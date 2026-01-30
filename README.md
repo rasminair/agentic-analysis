@@ -1,2 +1,2 @@
 # agentic-analysis
-Doing data analysis with agents
+To do data analysis with agents
